@@ -1,0 +1,11 @@
+# 真实配置含 DSN / 口令，绝不入库；只提交 config.yaml.example 模板。
+configs/config.yaml
+
+# 本地构建产物（前端按约定在服务器构建）。
+pmsd
+web/node_modules/
+web/dist/
+
+# Python 缓存。
+__pycache__/
+*.pyc
